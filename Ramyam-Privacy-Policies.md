@@ -2,7 +2,7 @@
 
 **Last updated: September 14, 2026**
 
-This Privacy Policy explains how **[App Name]** collects, uses, and protects information when you use our application.
+This Privacy Policy explains how **Ramyam Learnverse** collects, uses, and protects information when you use our application.
 
 ## Information We Collect
 
